@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PhishGuard AI</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#0f172a,#1e293b);
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .container{
+            background:#1e293b;
+            padding:40px;
+            border-radius:15px;
+            width:450px;
+            text-align:center;
+            box-shadow:0 0 20px rgba(255,0,0,0.4);
+        }
+
+        h1{
+            color:#ef4444;
+            margin-bottom:20px;
+        }
+
+        .url{
+            background:#334155;
+            padding:12px;
+            border-radius:8px;
+            margin-top:15px;
+            word-wrap:break-word;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            padding:12px 25px;
+            background:#38bdf8;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+        }
+
+        .btn:hover{
+            background:#0284c7;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>⚠️ Warning</h1>
+
+    <h2>This Website May Be Phishing</h2>
+
+    <div class="url">
+        {{ url }}
+    </div>
+
+    <a href="/" class="btn">
+        Check Another URL
+    </a>
+
+</div>
+
+</body>
+</html>
